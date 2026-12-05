@@ -10,6 +10,3 @@ set expandtab
 " Display
 set number
 set relativenumber
-
-" File Handling
-set noswapfile
