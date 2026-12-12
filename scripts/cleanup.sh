@@ -125,11 +125,11 @@ remove_link \
 
 
 # Wallpaper
-if [[ -f "$HOME/Pictures/wallpapers/wallpaper.png" ]] &&
+if [[ -f "$HOME/Pictures/Wallpapers/death-of-socrates.png" ]] &&
    cmp -s "$DOTFILES/assets/images/death-of-socrates.png" \
-          "$HOME/Pictures/wallpapers/wallpaper.png"; then
-    rm "$HOME/Pictures/wallpapers/wallpaper.png"
-    echo -e "${GREEN}Removed:${NC} ~/Pictures/wallpapers/wallpaper.png"
+          "$HOME/Pictures/Wallpapers/death-of-socrates.png"; then
+    rm "$HOME/Pictures/Wallpapers/death-of-socrates.png"
+    echo -e "${GREEN}Removed:${NC} ~/Pictures/Wallpapers/death-of-socrates.png"
 fi
 
 
