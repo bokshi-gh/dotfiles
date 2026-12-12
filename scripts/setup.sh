@@ -18,7 +18,7 @@ fi
 # Create required directories
 mkdir -p "$HOME/.ssh"
 mkdir -p "$HOME/.config/sway"
-mkdir -p "$HOME/Pictures/wallpapers"
+mkdir -p "$HOME/Pictures/Wallpapers"
 
 
 # Link a dotfiles file
