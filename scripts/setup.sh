@@ -152,9 +152,9 @@ chmod +x "$DOTFILES/sway/ac-notify.sh"
 
 # Wallpaper
 cp "$DOTFILES/assets/images/death-of-socrates.png" \
-    "$HOME/Pictures/wallpapers/wallpaper.png"
+    "$HOME/Pictures/Wallpapers/death-of-socrates.png"
 
-echo -e "${GREEN}Wallpaper copied:${NC} ~/Pictures/wallpapers/wallpaper.png"
+echo -e "${GREEN}Wallpaper copied:${NC} ~/Pictures/Wallpapers/death-of-socrates.png"
 
 
 echo ""
