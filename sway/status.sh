@@ -69,13 +69,13 @@ while true; do
         battery_text="N/A"
     fi
 
-    time=$(date '+%Y-%m-%d %H:%M:%S')
+    datetime=$(date '+%a, %d %b %Y %I:%M %p')
 
-    printf '%s | Vol: %s | Bat: %s | %s\n' \
+    printf '%s | Vol: %s | Bat: %s | Date: %s\n' \
         "$wifi_text" \
         "$volume" \
         "$battery_text" \
-        "$time"
+        "$datetime"
 
     sleep 1
 done
