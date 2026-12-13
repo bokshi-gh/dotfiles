@@ -10,12 +10,14 @@ while true; do
         wifi_text="Wi-Fi: Disconnected"
     fi
 
+    # Volume
+    volume=$(pactl get-sink-volume @DEFAULT_SINK@ | awk 'NR==1 {print $5}')
+
     if pactl get-sink-mute @DEFAULT_SINK@ | grep -q "yes"; then
-        volume="Muted"
-    else
-        volume=$(pactl get-sink-volume @DEFAULT_SINK@ | awk 'NR==1 {print $5}')
+        volume="${volume} (Muted)"
     fi
 
+    # Battery detection
     if [[ -f /sys/class/power_supply/BAT0/capacity ]]; then
         battery_path="/sys/class/power_supply/BAT0"
     elif [[ -f /sys/class/power_supply/BAT1/capacity ]]; then
@@ -32,10 +34,12 @@ while true; do
             now=$(cat "$battery_path/energy_now")
             full=$(cat "$battery_path/energy_full")
             power=$(cat "$battery_path/power_now" 2>/dev/null || echo 0)
+
         elif [[ -f "$battery_path/charge_now" ]]; then
             now=$(cat "$battery_path/charge_now")
             full=$(cat "$battery_path/charge_full")
             power=$(cat "$battery_path/current_now" 2>/dev/null || echo 0)
+
         else
             now=0
             full=0
@@ -69,8 +73,10 @@ while true; do
         battery_text="N/A"
     fi
 
+    # Date and time
     datetime=$(date '+%a, %d %b %Y %I:%M %p')
 
+    # Output
     printf '%s | Volume: %s | Battery: %s | Date & Time: %s\n' \
         "$wifi_text" \
         "$volume" \
