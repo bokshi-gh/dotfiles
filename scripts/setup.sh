@@ -1,3 +1,4 @@
+
 #!/bin/bash
 
 readonly DOTFILES="$HOME/dotfiles"
@@ -18,6 +19,7 @@ fi
 # Create required directories
 mkdir -p "$HOME/.ssh"
 mkdir -p "$HOME/.config/sway"
+mkdir -p "$HOME/.config/foot"
 mkdir -p "$HOME/Pictures/Wallpapers"
 
 
@@ -140,6 +142,7 @@ link_file \
 link_file \
     "$DOTFILES/sway/battery-notify.sh" \
     "$HOME/.config/sway/battery-notify.sh"
+
 link_file \
     "$DOTFILES/sway/ac-notify.sh" \
     "$HOME/.config/sway/ac-notify.sh"
@@ -148,6 +151,12 @@ chmod +x "$DOTFILES/sway/status.sh"
 chmod +x "$DOTFILES/sway/wifi-notify.sh"
 chmod +x "$DOTFILES/sway/battery-notify.sh"
 chmod +x "$DOTFILES/sway/ac-notify.sh"
+
+
+# Foot terminal
+link_file \
+    "$DOTFILES/foot/foot.ini" \
+    "$HOME/.config/foot/foot.ini"
 
 
 # Wallpaper
