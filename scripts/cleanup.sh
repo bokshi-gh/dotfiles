@@ -1,3 +1,4 @@
+
 #!/bin/bash
 
 readonly DOTFILES="$HOME/dotfiles"
@@ -122,6 +123,12 @@ remove_link \
 remove_link \
     "$DOTFILES/sway/ac-notify.sh" \
     "$HOME/.config/sway/ac-notify.sh"
+
+
+# Foot terminal
+remove_link \
+    "$DOTFILES/foot/foot.ini" \
+    "$HOME/.config/foot/foot.ini"
 
 
 # Wallpaper
