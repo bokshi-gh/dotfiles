@@ -1,4 +1,3 @@
-
 #!/bin/bash
 
 readonly DOTFILES="$HOME/dotfiles"
