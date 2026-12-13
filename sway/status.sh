@@ -71,7 +71,7 @@ while true; do
 
     datetime=$(date '+%a, %d %b %Y %I:%M %p')
 
-    printf '%s | Vol: %s | Bat: %s | Date & Time: %s\n' \
+    printf '%s | Volume: %s | Battery: %s | Date & Time: %s\n' \
         "$wifi_text" \
         "$volume" \
         "$battery_text" \
