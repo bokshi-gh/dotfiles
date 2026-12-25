@@ -1,1 +1,10 @@
+# Appearance
 font=JetBrainsMono Nerd Font 10
+
+# Notifications
+default-timeout=5000
+
+# Urgency styles
+[urgency=high]
+border-color=#c75b68
+background-color=#8f1d2c
