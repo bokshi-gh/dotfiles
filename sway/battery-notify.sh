@@ -52,10 +52,10 @@ check_battery() {
     if [[ "$ac" != "$last_ac" ]]; then
         if [[ "$ac" == "1" ]]; then
             notify-send "Charger Connected" \
-                "Power adapter plugged in"
+                "Power adapter plugged in."
         else
             notify-send "Charger Disconnected" \
-                "Power adapter unplugged"
+                "Power adapter unplugged."
         fi
     fi
 
@@ -64,12 +64,12 @@ check_battery() {
 
         if (( battery <= 20 && last_level > 20 )); then
             notify-send "Low Battery" \
-                "Battery is at ${battery}%"
+                "Battery is at ${battery}%."
         fi
 
         if (( battery <= 10 && last_level > 10 )); then
             notify-send -u critical "Very Low Battery" \
-                "Battery is at ${battery}%"
+                "Battery is at ${battery}%."
         fi
 
         if (( battery <= 5 && last_level > 5 )); then
@@ -81,7 +81,7 @@ check_battery() {
     # Battery fully charged
     if (( battery == 100 && last_level < 100 )); then
         notify-send "Battery Full" \
-            "Battery is fully charged"
+            "Battery is fully charged."
     fi
 
     last_level=$battery
