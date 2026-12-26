@@ -7,11 +7,9 @@ while true; do
         awk -F: '$2 == "wifi" && $3 == "connected" {print $4; exit}')
 
     if [[ -n "$current" && "$current" != "$last" ]]; then
-        notify-send -t 3000 "Wi-Fi Connected" "$current"
-        paplay /usr/share/sounds/freedesktop/stereo/network-connectivity-established.oga
+        notify-send "Wi-Fi Connected" "$current"
     elif [[ -z "$current" && -n "$last" ]]; then
-        notify-send -t 3000 "Wi-Fi Disconnected"
-        paplay /usr/share/sounds/freedesktop/stereo/network-connectivity-lost.oga
+        notify-send "Wi-Fi Disconnected"
     fi
 
     last="$current"
