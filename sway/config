@@ -47,7 +47,7 @@ input type:keyboard {
 
 bindsym $mod+Return exec $term
 bindsym $mod+Shift+q kill
-bindsym $mod+d exec $menu -f "JetBrainsMono Nerd Font 11"
+bindsym $mod+d exec $menu -f "JetBrainsMono Nerd Font 10"
 
 # Lock screen
 bindsym $mod+Ctrl+l exec swaylock -f -c 000000
@@ -168,8 +168,8 @@ bindsym --locked XF86AudioStop exec playerctl stop
 bindsym --locked XF86MonBrightnessDown exec brightnessctl set 5%-
 bindsym --locked XF86MonBrightnessUp exec brightnessctl set 5%+
 
-bindsym Print exec sh -c 'file="$HOME/Pictures/Screenshots/$(date +%Y-%m-%d_%H-%M-%S).png"; grim "$file" && notify-send -t 3000 "Screenshot" "Screenshot saved"
-bindsym $mod+Print exec sh -c 'file="$HOME/Pictures/Screenshots/$(date +%Y-%m-%d_%H-%M-%S).png"; grim -g "$(slurp)" "$file" && notify-send -t 3000 "Screenshot" "Selected area saved"
+bindsym Print exec sh -c 'file="$HOME/Pictures/Screenshots/$(date +%Y-%m-%d_%H-%M-%S).png"; grim "$file" && notify-send -t 3000 "Screenshot" "Screenshot saved"'
+bindsym $mod+Print exec sh -c 'file="$HOME/Pictures/Screenshots/$(date +%Y-%m-%d_%H-%M-%S).png"; grim -g "$(slurp)" "$file" && notify-send -t 3000 "Screenshot" "Selected area saved"'
 
 
 # Notifications
