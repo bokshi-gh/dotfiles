@@ -3,7 +3,6 @@ font=JetBrainsMono Nerd Font 10
 
 # General
 default-timeout=5000
-ignore-timeout=1
 on-notify=exec paplay /usr/share/sounds/freedesktop/stereo/message.oga
 
 # Critical urgency
@@ -11,4 +10,5 @@ on-notify=exec paplay /usr/share/sounds/freedesktop/stereo/message.oga
 background-color=#8f1d2c
 border-color=#c75b68
 default-timeout=10000
+ignore-timeout=1
 on-notify=exec paplay /usr/share/sounds/freedesktop/stereo/dialog-warning.oga
