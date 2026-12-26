@@ -11,9 +11,9 @@ nmcli monitor | while read -r _; do
     current=$(get_wifi)
 
     if [[ -n "$current" && "$current" != "$last" ]]; then
-        notify-send "Wi-Fi Connected" "$current"
+        notify-send "Wi-Fi Connected" "Connected to \"$current\"."
     elif [[ -z "$current" && -n "$last" ]]; then
-        notify-send "Wi-Fi Disconnected"
+        notify-send "Wi-Fi Disconnected" "Disconnected from \"$last\"."
     fi
 
     last="$current"
