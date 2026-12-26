@@ -168,8 +168,8 @@ bindsym --locked XF86AudioStop exec playerctl stop
 bindsym --locked XF86MonBrightnessDown exec brightnessctl set 5%-
 bindsym --locked XF86MonBrightnessUp exec brightnessctl set 5%+
 
-bindsym Print exec sh -c 'file="$HOME/Pictures/Screenshots/$(date +%Y-%m-%d_%H-%M-%S).png"; grim "$file" && notify-send "Screenshot captured" "$(basename "$file")\nSaved in Pictures/Screenshots"'
-bindsym $mod+Print exec sh -c 'file="$HOME/Pictures/Screenshots/$(date +%Y-%m-%d_%H-%M-%S).png"; grim -g "$(slurp)" "$file" && notify-send "Screenshot captured" "$(basename "$file")\nSaved in Pictures/Screenshots"'
+bindsym Print exec sh -c 'file="$HOME/Pictures/Screenshots/$(date +%Y-%m-%d_%H-%M-%S).png"; grim "$file" && notify-send "Full Screen Captured" "Your entire screen has been saved successfully."'
+bindsym $mod+Print exec sh -c 'file="$HOME/Pictures/Screenshots/$(date +%Y-%m-%d_%H-%M-%S).png"; grim -g "$(slurp)" "$file" && notify-send "Area Captured" "Your selected region has been saved successfully."'
 
 
 # Notifications
