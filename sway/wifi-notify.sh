@@ -13,5 +13,5 @@ while true; do
     fi
 
     last="$current"
-    sleep 3
+    sleep 5
 done
