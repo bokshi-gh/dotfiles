@@ -31,13 +31,13 @@ while true; do
     if [[ "$status" == "Discharging" ]]; then
 
         if (( battery <= 20 && last_level > 20 )); then
-            notify-send -u critical -t 5000 \
+            notify-send \
                 "Low Battery" \
                 "Battery is at ${battery}%"
         fi
 
         if (( battery <= 10 && last_level > 10 )); then
-            notify-send -u critical -t 5000 \
+            notify-send -u critical \
                 "Very Low Battery" \
                 "Battery is at ${battery}%"
         fi
@@ -58,5 +58,5 @@ while true; do
     last_level=$battery
     last_ac=$ac
 
-    sleep 3
+    sleep 5
 done
